@@ -38,28 +38,47 @@
             key-positions = <0 1>;
             bindings = <&kp ESC>;
         };
-
-        combo_tvp {
-            timeout-ms = <100>;
-            key-positions = <11 12 13>;
-            bindings = <&tog TVP1>;
-        };
     };
 
-    macros {
-        gif: gif {
-            label = "giphy";
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings =
-                <&macro_press>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp N2>,
-                <&macro_release>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp G &kp I &kp F>;
+    behaviors {
+        hml: hml {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HML";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            quick-tap-ms = <175>;
+            require-prior-idle-ms = <150>;
+            flavor = "balanced";
+            hold-trigger-key-positions = <20 0 1 2 4 3 14 13 12 11 10 21 22 23 25 24 32 33 34 35 36 37>;
+            hold-trigger-on-release;
+        };
+
+        hmr: hmr {
+            compatible = "zmk,behavior-hold-tap";
+            label = "HMR";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            quick-tap-ms = <175>;
+            require-prior-idle-ms = <150>;
+            flavor = "balanced";
+            hold-trigger-key-positions = <5 7 6 8 9 31 19 28 18 17 16 15 26 27 29 30 37 36 35 34 33 32>;
+            hold-trigger-on-release;
+        };
+
+        bksp_layer: bksp_layer {
+            compatible = "zmk,behavior-hold-tap";
+            label = "BKSP_LAYER";
+            bindings = <&mo>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            quick-tap-ms = <175>;
+            require-prior-idle-ms = <150>;
+            flavor = "balanced";
         };
     };
 
@@ -85,10 +104,10 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-         &kp Q             &kp W               &kp F           &kp P               &kp G        &kp J    &kp L                &kp U            &kp Y                &kp SEMI
-         &mt LEFT_SHIFT A  &mt LEFT_CONTROL R  &mt LEFT_ALT S  &mt LEFT_COMMAND T  &kp D        &kp H    &mt RIGHT_COMMAND N  &mt RIGHT_ALT E  &mt RIGHT_CONTROL I  &mt RIGHT_SHIFT O
-&kp TAB  &kp Z             &kp X               &kp C           &kp V               &kp B        &kp K    &kp M                &kp COMMA        &kp DOT              &kp FSLH           &kp BSLH
-                                               &kp ESCAPE      &lt NAV TAB         &kp SPACE    &kp RET  &lt SYM ESC          &kp BSPC
+         &kp Q              &kp W                &kp E            &kp R                &kp T        &kp Y    &kp U                 &kp I             &kp O                 &kp P
+         &hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_COMMAND F  &kp G        &kp H    &hmr RIGHT_COMMAND J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT SEMICOLON
+&kp TAB  &kp Z              &kp X                &kp C            &kp V                &kp B        &kp N    &kp M                 &kp COMMA         &kp DOT               &kp SLASH                   &kp BSLH
+                                                 &kp ESCAPE       &lt NAV TAB          &kp SPACE    &kp RET  &lt SYM ESC           &kp BSPC
             >;
         };
 
