@@ -43,6 +43,116 @@
             key-positions = <35 34>;
             layers = <4>;
         };
+
+        left_parent {
+            bindings = <&kp LEFT_PARENTHESIS>;
+            key-positions = <3 4>;
+        };
+
+        right_parent {
+            bindings = <&kp RIGHT_PARENTHESIS>;
+            key-positions = <5 6>;
+        };
+
+        left_braket {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <13 14>;
+        };
+
+        right_braket {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <16 15>;
+        };
+
+        left_brace {
+            bindings = <&kp LEFT_BRACE>;
+            key-positions = <25 24>;
+        };
+
+        right_brace {
+            bindings = <&kp RIGHT_BRACE>;
+            key-positions = <26 27>;
+        };
+
+        dollar {
+            bindings = <&kp DOLLAR>;
+            key-positions = <7 16>;
+        };
+
+        caret {
+            bindings = <&kp CARET>;
+            key-positions = <2 13>;
+        };
+
+        tilde {
+            bindings = <&kp TILDE>;
+            key-positions = <13 12>;
+        };
+
+        grave {
+            bindings = <&kp GRAVE>;
+            key-positions = <12 11>;
+        };
+
+        plus {
+            bindings = <&kp PLUS>;
+            key-positions = <24 23>;
+        };
+
+        asterisk {
+            bindings = <&kp ASTERISK>;
+            key-positions = <23 22>;
+        };
+
+        minus {
+            bindings = <&kp MINUS>;
+            key-positions = <27 28>;
+        };
+
+        underscore {
+            bindings = <&kp UNDERSCORE>;
+            key-positions = <28 29>;
+        };
+
+        pipe {
+            bindings = <&kp PIPE>;
+            key-positions = <16 17>;
+        };
+
+        backslash {
+            bindings = <&kp BACKSLASH>;
+            key-positions = <17 18>;
+        };
+
+        perscent {
+            bindings = <&kp PERCENT>;
+            key-positions = <6 7>;
+        };
+
+        hash {
+            bindings = <&kp HASH>;
+            key-positions = <3 2>;
+        };
+
+        ampersand {
+            bindings = <&kp AMPERSAND>;
+            key-positions = <7 8>;
+        };
+
+        at {
+            bindings = <&kp AT>;
+            key-positions = <1 2>;
+        };
+
+        equal {
+            bindings = <&kp EQUAL>;
+            key-positions = <16 17 18>;
+        };
+
+        exclamation {
+            bindings = <&kp EXCLAMATION>;
+            key-positions = <13 12 11>;
+        };
     };
 
     behaviors {
